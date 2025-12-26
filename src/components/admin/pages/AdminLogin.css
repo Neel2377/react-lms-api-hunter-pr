@@ -1,0 +1,145 @@
+:root {
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --danger: #ef4444;
+  --bg: #eef2ff;
+  --text: #1e293b;
+  --radius: 10px;
+}
+
+/* Page Layout */
+.admin-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  padding: 1rem;
+}
+
+/* Card */
+.admin-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Header */
+.admin-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--text);
+  text-align: center;
+}
+
+.admin-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 1.5rem;
+}
+
+/* Form */
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.input {
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--primary);
+}
+
+.input.error {
+  border-color: var(--danger);
+}
+
+/* Error Text */
+.error-text {
+  font-size: 0.8rem;
+  color: var(--danger);
+  margin-top: -6px;
+}
+
+/* Button */
+.admin-btn {
+  background: var(--primary);
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.admin-btn:hover {
+  background: var(--primary-hover);
+}
+
+.admin-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Helper Text */
+.default-note {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 10px;
+  color: #475569;
+}
+
+.back-link {
+  display: block;
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .admin-card {
+    padding: 1.5rem;
+  }
+
+  .admin-title {
+    font-size: 1.45rem;
+  }
+}
